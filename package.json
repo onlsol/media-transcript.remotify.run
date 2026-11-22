@@ -1,0 +1,48 @@
+{
+  "name": "media-transcript-mcp",
+  "version": "0.1.0",
+  "description": "MCP tools to fetch, search and cite YouTube captions and podcast transcripts from any MCP client, agent or script.",
+  "mcpName": "io.github.onlsol/media-transcript-remotify-mcp",
+  "type": "module",
+  "bin": {
+    "media-transcript-mcp": "server.js"
+  },
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "server.js",
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.24.0"
+  },
+  "keywords": [
+    "mcp",
+    "remotify",
+    "transcript",
+    "youtube",
+    "podcast"
+  ],
+  "author": {
+    "name": "Online Solution",
+    "url": "https://www.online-solution.biz/"
+  },
+  "homepage": "https://media-transcript.remotify.run",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onlsol/media-transcript.remotify.run.git"
+  },
+  "bugs": {
+    "url": "https://github.com/onlsol/media-transcript.remotify.run/issues"
+  },
+  "license": "Apache-2.0"
+}
