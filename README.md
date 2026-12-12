@@ -124,14 +124,9 @@ Podcasts work the same way with a feed URL and an episode.
 
 ## Security model
 
-- Requests come from your IP address. The connector requests the captions
-  or transcript itself, from your machine, so YouTube and podcast
-  publishers see your own IP address. It requests only the video or feed
-  that you named in a tool call, and nothing for any other user. While it
-  runs and no tool call is active, it only stays in touch with the hosted
-  service and requests nothing from other sites. There is no setting to
-  turn this off; retrieving captions and transcripts needs it, while
-  loading your own files does not.
+- Requests come from the client IP. The connector fetches captions and
+  transcripts on the client machine, so YouTube and podcast publishers see
+  the client IP. It fetches only the items named in a tool call.
 - Read-only tools. They are marked read-only and change nothing on your
   machine.
 - Local files on request only. A file is read only when you pass its path to
