@@ -1,6 +1,6 @@
 {
   "name": "media-transcript-mcp",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "MCP tools to fetch, search and cite YouTube captions and podcast transcripts from any MCP client, agent or script.",
   "mcpName": "io.github.onlsol/media-transcript-remotify-mcp",
   "type": "module",
@@ -23,7 +23,7 @@
     "NOTICE"
   ],
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.24.0"
+    "@modelcontextprotocol/sdk": "^1.32.2"
   },
   "keywords": [
     "mcp",
